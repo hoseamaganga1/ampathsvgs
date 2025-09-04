@@ -1,0 +1,2 @@
+# ampathsvgs
+store svgs
